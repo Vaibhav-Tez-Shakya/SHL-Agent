@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHL Assessment Recommender</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SHL Assessment Recommender</h1>
+            <div class="api-status">
+                <span class="status-dot"></span>
+                API ready
+            </div>
+        </header>
+
+        <div class="subtitle">
+            Tell me what role or skills you want to assess. I can clarify, recommend SHL assessments, refine the shortlist, or compare named assessments.
+        </div>
+
+        <div class="quick-examples">
+            <span class="examples-label">Try These</span>
+            <div class="example-buttons">
+                <button class="example-btn" data-query="I'm hiring a Java developer">Java developer</button>
+                <button class="example-btn" data-query="I need an assessment">Vague request</button>
+                <button class="example-btn" data-query="Add personality tests to my search">Add personality</button>
+                <button class="example-btn" data-query="Compare OPQ32r and GSA">Compare</button>
+            </div>
+        </div>
+
+        <div id="chatMessages" class="chat-messages">
+            <div class="message system">
+                <div class="message-content">
+                    Welcome! Tell me what role or skills you're hiring for.
+                </div>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Describe the role or skills to assess..." />
+            <div class="button-group">
+                <button id="sendBtn">Send</button>
+                <button id="resetBtn" class="reset-btn">Reset</button>
+            </div>
+        </div>
+
+        <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+            <div class="spinner"></div>
+            <span>Thinking...</span>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

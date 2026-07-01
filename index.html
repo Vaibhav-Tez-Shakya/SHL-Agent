@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHL Assessment Recommender</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SHL Assessment Recommender</h1>
+            <p class="subtitle">Tell me what role or skills you want to assess. I can clarify, recommend SHL assessments, refine the shortlist, or compare named assessments.</p>
+        </header>
+
+        <div class="quick-examples">
+            <button class="example-btn" data-query="I'm hiring a Java developer">Java developer</button>
+            <button class="example-btn" data-query="I need an assessment">Vague request</button>
+            <button class="example-btn" data-query="Add personality tests to my search">Add personality</button>
+            <button class="example-btn" data-query="Compare OPQ32r and GSA">Compare OPQ and GSA</button>
+        </div>
+
+        <div class="how-it-works">
+            <p><strong>How It Works:</strong> The page sends the full chat history to /chat. The API responds with a reply and, when ready, catalog-only recommendations.</p>
+        </div>
+
+        <div id="chatMessages" class="chat-messages">
+            <div class="message system">
+                <div class="message-content">
+                    Hi! I'm your SHL Assessment Recommender. Tell me what role or skills you're hiring for, and I'll find the right assessments for you.
+                </div>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Describe the role or skills to assess..." />
+            <button id="sendBtn">Send</button>
+            <button id="resetBtn" class="reset-btn">Reset</button>
+        </div>
+
+        <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+            <div class="spinner"></div>
+            <span>Thinking...</span>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

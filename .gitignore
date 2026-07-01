@@ -1,0 +1,51 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Data Files
+data/
+*.db
+*.sqlite
+
+# Test Files
+tests/
+test_*.py
+
+# Catalog Data
+app/catalog/data/*.json
+!app/catalog/data/assessments.json
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Deployment
+*.pid
